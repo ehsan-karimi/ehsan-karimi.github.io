@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ehsan Karimi</title>
-<meta name="description" content="Ehsan Karimi — research on bias and fairness in generative vision models.">
+<meta name="description" content="Ehsan Karimi — multimodal generative AI, vision-language models and the evaluation of their biases. M.Sc. Data Science, University of Verona.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
@@ -68,6 +68,23 @@
   dl.timeline dd { margin: 0; }
   dl.timeline dd small { display: block; color: var(--muted); font-size: 14px; }
 
+  .entry { margin: 0 0 22px; }
+  .entry:last-child { margin-bottom: 0; }
+  .entry-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+  .entry-head h3 { font-size: 16px; font-weight: 600; margin: 0; line-height: 1.4; }
+  .entry-head .when { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .entry .where { color: var(--muted); font-size: 14.5px; margin: 2px 0 6px; }
+  .entry p { margin: 0; }
+  .pub { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  .pub .title { font-family: "Source Serif 4", Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.3; margin: 0 0 6px; }
+  .pub .authors { margin: 0 0 4px; }
+  .pub .venue { color: var(--muted); font-size: 14.5px; margin: 0 0 10px; }
+  .pub .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pub .actions a { font-size: 13.5px; }
+  .skills { display: grid; grid-template-columns: 130px 1fr; gap: 8px 20px; margin: 0; }
+  .skills dt { color: var(--muted); font-size: 14px; padding-top: 1px; }
+  .skills dd { margin: 0; }
+
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
 
   @media (max-width: 560px) {
@@ -75,6 +92,9 @@
     header { padding: 48px 0 28px; }
     dl.timeline { grid-template-columns: 1fr; gap: 2px; }
     dl.timeline dd { margin-bottom: 12px; }
+    .entry-head { flex-direction: column; gap: 0; }
+    .skills { grid-template-columns: 1fr; gap: 0; }
+    .skills dd { margin-bottom: 10px; }
   }
 </style>
 </head>
@@ -85,7 +105,8 @@
     <a class="brand" href="#">Ehsan Karimi</a>
     <ul>
       <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -94,7 +115,7 @@
 <main class="wrap">
   <header>
     <h1>Ehsan Karimi</h1>
-    <p class="tagline">I work on bias and fairness in text-to-image and vision-language models.</p>
+    <p class="tagline">Multimodal generative AI — unified image–text models, vision-language models, and how we evaluate their biases.</p>
     <div class="links">
       <a class="btn" href="https://github.com/ehsan-karimi">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -110,37 +131,98 @@
 
   <section id="about">
     <h2>About</h2>
-    <!-- EDIT: replace with your own bio (program, university, advisor, what you're looking for). -->
-    <p>I'm a researcher interested in how generative vision models represent people and the world, and in how we measure the biases they carry. I care about evaluation that is careful, transparent and reproducible.</p>
+    <p>I hold an M.Sc. in Data Science from the <strong>University of Verona</strong> (2026), where my thesis studied cross-modal bias in unified multimodal models — single models that generate both images and text — supervised by Prof. Marco Cristani, in collaboration with Fondazione Bruno Kessler (FBK).</p>
+    <p>I've also worked on multimodal interaction for generative fashion design, and co-authored a survey on animal re-identification published in <em>Information Fusion</em>. Before research, I was an Android developer shipping real-time video and telemedicine apps, and I bring that engineering habit to research code: pipelines that run at scale and results that can be audited.</p>
+    <div class="interests" style="margin-top:18px">
+      <span class="tag">Multimodal generative AI</span>
+      <span class="tag">Unified image–text models</span>
+      <span class="tag">Vision-language models</span>
+      <span class="tag">Sketch / region / text-conditioned generation</span>
+      <span class="tag">Evaluation &amp; bias of generative models</span>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <article class="pub">
+      <p class="title">From species-specific models to universal re-ID: a survey of animal re-identification</p>
+      <p class="authors">Cigdem Beyan, Anil Osman Tur, <strong>Ehsan Karimi</strong></p>
+      <p class="venue"><em>Information Fusion</em>, vol. 133, art. 104323, Elsevier, 2026 · open access</p>
+      <div class="actions">
+        <a class="btn" href="https://doi.org/10.1016/j.inffus.2026.104323">Paper (DOI)</a>
+      </div>
+    </article>
   </section>
 
   <section id="research">
-    <h2>Research interests</h2>
-    <div class="interests">
-      <span class="tag">Text-to-image models</span>
-      <span class="tag">Bias &amp; fairness</span>
-      <span class="tag">Vision-language models</span>
-      <span class="tag">Evaluation methodology</span>
-      <span class="tag">Natural language processing</span>
+    <h2>Research experience</h2>
+    <div class="entry">
+      <div class="entry-head"><h3>Thesis research: cross-modal bias in unified multimodal models</h3><span class="when">2026</span></div>
+      <div class="where">University of Verona, with FBK · Supervisor: Prof. Marco Cristani</div>
+      <p>Thesis: <em>Does a Unified Model Carry the Same Bias into Its Words as into Its Pictures?</em> Large-scale LLM and vision-language model pipelines run on the CINECA Leonardo supercomputer.</p>
     </div>
-    <!-- EDIT: add a Publications list here once papers are public. -->
+    <div class="entry">
+      <div class="entry-head"><h3>Research collaboration: generative AI for fashion design</h3><span class="when">Mar – Aug 2026</span></div>
+      <div class="where">University of Verona, group of Prof. Marco Cristani, with FBK</div>
+      <p>A design platform where users steer image generation with freehand sketches, region-level descriptions and a global text prompt, plus an evaluation framework for localization, image quality, semantic alignment and colour accuracy.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Research internship: computer vision and multimodal learning</h3><span class="when">Jun – Aug 2025</span></div>
+      <div class="where">University of Verona · Supervisor: Prof. Cigdem Beyan, co-supervisor: Prof. Vittorio Murino</div>
+      <p>CLIP and CLIP-ReID for animal re-identification; a systematic literature review of 41 works (2020–2025) that became the <em>Information Fusion</em> survey.</p>
+    </div>
   </section>
 
-  <!-- EDIT: fill in and uncomment
   <section id="education">
     <h2>Education</h2>
-    <dl class="timeline">
-      <dt>2024 – now</dt>
-      <dd>Degree, Program<small>University</small></dd>
-      <dt>2020 – 2024</dt>
-      <dd>Degree, Program<small>University</small></dd>
+    <div class="entry">
+      <div class="entry-head"><h3>M.Sc. in Data Science</h3><span class="when">2023 – 2026</span></div>
+      <div class="where">University of Verona, Italy</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>B.Sc. in Computer Software Engineering</h3><span class="when">2020 – 2022</span></div>
+      <div class="where">Azad University, Mashhad, Iran</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Associate Degree in Computer Software Engineering</h3><span class="when">2016 – 2019</span></div>
+      <div class="where">Montazeri Technical College, Mashhad, Iran</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Industry experience</h2>
+    <div class="entry">
+      <div class="entry-head"><h3>Android Developer · Meetino</h3><span class="when">Aug 2021 – Jun 2022</span></div>
+      <div class="where">Helsinki, Finland</div>
+      <p>Sole Android owner of a real-time video meeting app: architecture and complex UI flows.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Android Developer · Hamrah Doctor</h3><span class="when">Feb – Jul 2021</span></div>
+      <div class="where">Mashhad, Iran</div>
+      <p>Telemedicine apps with audio/video consultations in Kotlin and Java.</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><h3>Android Developer · ItPaydar</h3><span class="when">Aug 2019 – Aug 2020</span></div>
+      <div class="where">Mashhad, Iran</div>
+      <p>Android features in Java, working with backend and client teams.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Programming</dt><dd>Python, Java, Kotlin, Go, TypeScript, SQL</dd>
+      <dt>AI / ML</dt><dd>PyTorch, Hugging Face Transformers, vLLM, diffusion models, scikit-learn, OpenCV</dd>
+      <dt>Models</dt><dd>LLMs, vision-language models (LLaVA, CLIP, BLIP, Pixtral, Molmo), unified models, image generators (FLUX)</dd>
+      <dt>Infrastructure</dt><dd>Slurm on HPC (CINECA Leonardo), GPU servers, Docker, Git, Linux</dd>
+      <dt>Web / mobile</dt><dd>React, GraphQL, REST APIs, PostgreSQL, native Android</dd>
+      <dt>Languages</dt><dd>Persian (native), English (B2), Italian (A2)</dd>
     </dl>
   </section>
-  -->
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>Email me at <a href="mailto:Ehsan.karimi@studenti.univr.it">Ehsan.karimi@studenti.univr.it</a>, or find me on <a href="https://www.linkedin.com/in/ehsan-karimii/">LinkedIn</a>.</p>
+    <p>Based in Verona, Italy. Email me at <a href="mailto:Ehsan.karimi@studenti.univr.it">Ehsan.karimi@studenti.univr.it</a>, or find me on <a href="https://www.linkedin.com/in/ehsan-karimii/">LinkedIn</a>.</p>
   </section>
 </main>
 
