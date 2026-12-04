@@ -31,7 +31,7 @@
 
   nav { border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
-  nav .brand { font-weight: 600; color: var(--text); text-decoration: none; }
+  nav .brand { font-weight: 600; color: var(--text); text-decoration: none; white-space: nowrap; }
   nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
   nav ul a { color: var(--muted); text-decoration: none; }
   nav ul a:hover { color: var(--text); }
@@ -88,13 +88,21 @@
   footer { border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
 
   @media (max-width: 560px) {
-    nav ul { gap: 14px; font-size: 14px; }
+    nav ul { gap: 12px; font-size: 13.5px; }
+    nav .brand { font-size: 15px; }
     header { padding: 48px 0 28px; }
     dl.timeline { grid-template-columns: 1fr; gap: 2px; }
     dl.timeline dd { margin-bottom: 12px; }
     .entry-head { flex-direction: column; gap: 0; }
     .skills { grid-template-columns: 1fr; gap: 0; }
     .skills dd { margin-bottom: 10px; }
+  }
+  @media (max-width: 400px) {
+    nav ul li:first-child { display: none; }
+  }
+  @media (max-width: 340px) {
+    nav ul { gap: 9px; font-size: 12.5px; }
+    nav .brand { font-size: 14px; }
   }
 </style>
 </head>
@@ -114,8 +122,8 @@
 
 <main class="wrap">
   <header>
-    <h1>Ehsan Karimi</h1>
-    <p class="tagline">Multimodal generative AI — unified image–text models, vision-language models, and how we evaluate their biases.</p>
+    <h1>Researcher in fairness of multimodal generative AI</h1>
+    <p class="tagline">I'm Ehsan Karimi. I study how unified image–text and vision-language models carry bias, and how to measure it.</p>
     <div class="links">
       <a class="btn" href="https://github.com/ehsan-karimi">
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
